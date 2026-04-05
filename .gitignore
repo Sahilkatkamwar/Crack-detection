@@ -1,0 +1,9 @@
+cache/
+images/
+images_resized/
+logs/
+masks/
+models/
+results/
+script/.venv/
+tests/
